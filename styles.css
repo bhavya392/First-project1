@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Outfit:wght@100..900&display=swap");
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Josefin Sans", sans-serif;
+}
+.topbar {
+  background-color: red;
+  display: flex;
+  justify-content: space-between;
+}
+.topbar-links {
+  display: flex;
+}
+.active-button {
+  background-color: orange;
+  border-radius: 5px;
+}
+.bg-brand {
+  background-color: orange !important;
+  border: 1px solid orange !important;
+}
